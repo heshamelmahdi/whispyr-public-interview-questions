@@ -2,14 +2,13 @@
 
 ## Overview
 
-This problem is designed to assess your problem-solving approach, code organization skills, and programming thinking. You should take approximately 15 minutes to solve this problem.
+This problem is designed to assess your problem-solving approach, code organization skills, and programming thinking. You should come to the interview with this question solved.
 
 **Instructions:**
-- You may use any programming language (Python or JavaScript/TypeScript preferred)
-- You are encouraged to use Google, AI assistants, documentation, or any other resources you would normally use while programming
-- Focus on demonstrating your problem-solving approach and code organization
-- Organize your solution into multiple functions and files where appropriate
-- Explain your thinking process as you work
+- You may use either Python or JavaScript/TypeScript
+- You are allowed and encouraged to use Google, AI assistants, documentation, or any other resources you would normally use while programming
+- Focus on demonstrating your problem-solving approach and code organization (there is no specific answer we are looking for)
+- Organize your solution into multiple functions and files if you deem this as appropriate
 
 ---
 
@@ -22,7 +21,7 @@ You're building a text processing system that can apply multiple transformations
 
 **Core Functionality:**
 1. Create a pipeline that can process text through multiple steps:
-   - **Clean**: Remove extra whitespace, normalize line endings
+   - **Clean**: Remove extra whitespace
    - **Transform**: Convert to lowercase, remove punctuation
    - **Analyze**: Count words, characters, sentences
 2. Make the pipeline configurable (choose which steps to apply)
@@ -63,40 +62,4 @@ stats = pipeline.get_statistics()
 - Clean interfaces between components
 - Efficient data processing and transformation
 - Consideration of different input types and formats
-
-**Communication:**
-- Explain your architectural decisions
-- Discuss how you're making the system extensible
-- Articulate your approach to handling different data types
-- Describe your strategy for organizing the code
-
-### Time Estimate
-15 minutes
-
-### Evaluation Criteria
-
-**Excellent:**
-- Clear, extensible pipeline architecture
-- Well-separated processing modules with clean interfaces
-- Thoughtful configuration system
-- Easy to add new processing steps
-- Handles multiple input types gracefully
-
-**Good:**
-- Solid pipeline design with reasonable modularity
-- Good separation between different processing steps
-- Configurable system that works for basic cases
-- Generally well-organized code structure
-
-**Satisfactory:**
-- Basic pipeline that processes text through multiple steps
-- Some separation of processing logic
-- Configuration system that handles core requirements
-- Working solution with room for improvement
-
-**Needs Improvement:**
-- Monolithic or poorly organized code
-- Difficult to extend or modify
-- Limited configuration options
-- Unclear data flow or processing logic
 
